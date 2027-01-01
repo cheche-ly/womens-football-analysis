@@ -1,0 +1,635 @@
+League,match_date,home_team_name,away_team_name,home_score,away_score
+WSL,2023-11-05,Brighton & Hove Albion WFC,Manchester United W,2,2
+WSL,2024-03-23,Manchester City WFC,Manchester United W,3,1
+WSL,2024-04-21,Manchester United W,Tottenham Hotspur Women,2,2
+WSL,2024-04-28,Aston Villa W,West Ham United LFC,1,1
+WSL,2023-12-09,Manchester City WFC,Aston Villa W,2,1
+WSL,2024-04-17,Chelsea FCW,Aston Villa W,3,0
+WSL,2023-12-17,Aston Villa W,Brighton & Hove Albion WFC,1,0
+WSL,2024-03-16,Everton LFC,Aston Villa W,1,2
+WSL,2024-02-03,Aston Villa W,Bristol City WFC,2,2
+WSL,2023-10-08,Liverpool WFC,Aston Villa W,2,0
+WSL,2024-02-04,Chelsea FCW,Everton LFC,3,0
+WSL,2023-10-14,Chelsea FCW,West Ham United LFC,2,0
+WSL,2023-10-08,Brighton & Hove Albion WFC,West Ham United LFC,0,2
+WSL,2024-02-04,Liverpool WFC,Tottenham Hotspur Women,1,1
+WSL,2024-02-18,Brighton & Hove Albion WFC,Liverpool WFC,0,1
+WSL,2024-04-28,Bristol City WFC,Manchester City WFC,0,4
+WSL,2024-05-18,Leicester City WFC,Liverpool WFC,0,4
+WSL,2024-05-18,Arsenal WFC,Brighton & Hove Albion WFC,5,0
+WSL,2024-05-05,Chelsea FCW,Bristol City WFC,8,0
+WSL,2024-05-04,Everton LFC,Tottenham Hotspur Women,2,2
+WSL,2024-04-28,Leicester City WFC,Manchester United W,0,1
+WSL,2024-04-21,Manchester City WFC,West Ham United LFC,5,0
+WSL,2024-04-21,Arsenal WFC,Leicester City WFC,3,0
+WSL,2024-05-04,Brighton & Hove Albion WFC,Aston Villa W,0,1
+WSL,2024-05-01,Liverpool WFC,Chelsea FCW,4,3
+WSL,2024-04-19,Brighton & Hove Albion WFC,Everton LFC,1,2
+WSL,2024-03-24,Leicester City WFC,Brighton & Hove Albion WFC,2,3
+WSL,2024-03-31,Manchester United W,Everton LFC,4,1
+WSL,2024-03-30,Liverpool WFC,Manchester City WFC,1,4
+WSL,2024-03-24,Everton LFC,Liverpool WFC,0,0
+WSL,2024-04-14,Arsenal WFC,Bristol City WFC,5,0
+WSL,2024-05-15,Tottenham Hotspur Women,Chelsea FCW,0,1
+WSL,2024-03-17,Brighton & Hove Albion WFC,Manchester City WFC,1,4
+WSL,2024-03-17,Manchester United W,Bristol City WFC,2,0
+WSL,2024-03-17,Liverpool WFC,West Ham United LFC,3,1
+WSL,2024-03-24,Aston Villa W,Arsenal WFC,1,3
+WSL,2024-03-03,West Ham United LFC,Manchester United W,1,1
+WSL,2024-03-03,Bristol City WFC,Brighton & Hove Albion WFC,3,7
+WSL,2024-03-03,Aston Villa W,Liverpool WFC,1,4
+WSL,2024-03-15,Chelsea FCW,Arsenal WFC,3,1
+WSL,2024-02-04,West Ham United LFC,Arsenal WFC,2,1
+WSL,2024-02-17,Arsenal WFC,Manchester United W,3,1
+WSL,2024-02-16,Chelsea FCW,Manchester City WFC,0,1
+WSL,2024-01-28,Everton LFC,Leicester City WFC,0,1
+WSL,2024-01-28,Liverpool WFC,Arsenal WFC,0,2
+WSL,2024-01-21,Chelsea FCW,Manchester United W,3,1
+WSL,2024-01-21,Brighton & Hove Albion WFC,Bristol City WFC,3,2
+WSL,2024-01-20,Arsenal WFC,Everton LFC,2,1
+WSL,2023-12-17,Bristol City WFC,Chelsea FCW,0,3
+WSL,2023-12-16,Tottenham Hotspur Women,Arsenal WFC,1,0
+WSL,2023-12-10,West Ham United LFC,Everton LFC,0,1
+WSL,2023-12-10,Brighton & Hove Albion WFC,Leicester City WFC,2,2
+WSL,2023-12-10,Arsenal WFC,Chelsea FCW,4,1
+WSL,2023-12-17,Manchester United W,Liverpool WFC,1,2
+WSL,2023-11-26,Chelsea FCW,Leicester City WFC,5,2
+WSL,2023-11-26,Bristol City WFC,Manchester United W,0,2
+WSL,2023-10-01,Bristol City WFC,Leicester City WFC,2,4
+WSL,2023-10-22,Bristol City WFC,Arsenal WFC,1,2
+WSL,2023-10-21,Aston Villa W,Tottenham Hotspur Women,2,4
+WSL,2023-10-22,Chelsea FCW,Brighton & Hove Albion WFC,4,2
+WSL,2023-11-04,Aston Villa W,Chelsea FCW,0,6
+WSL,2023-10-22,Everton LFC,Manchester United W,0,5
+WSL,2023-10-22,West Ham United LFC,Liverpool WFC,1,1
+WSL,2023-10-21,Leicester City WFC,Manchester City WFC,0,1
+WSL,2023-10-15,Manchester United W,Leicester City WFC,1,1
+WSL,2023-10-15,Arsenal WFC,Aston Villa W,2,1
+WSL,2023-10-15,Manchester City WFC,Bristol City WFC,5,0
+WSL,2023-10-01,West Ham United LFC,Manchester City WFC,0,2
+WSL,2023-10-15,Brighton & Hove Albion WFC,Tottenham Hotspur Women,1,3
+WSL,2023-10-08,Leicester City WFC,Everton LFC,1,0
+WSL,2023-10-08,Manchester City WFC,Chelsea FCW,1,1
+WSL,2023-10-08,Tottenham Hotspur Women,Bristol City WFC,3,1
+WSL,2024-05-18,Tottenham Hotspur Women,West Ham United LFC,3,1
+WSL,2024-05-18,Manchester United W,Chelsea FCW,0,6
+WSL,2024-05-18,Aston Villa W,Manchester City WFC,1,2
+WSL,2024-05-18,Bristol City WFC,Everton LFC,0,4
+WSL,2024-05-05,Liverpool WFC,Manchester United W,1,0
+WSL,2024-05-05,West Ham United LFC,Leicester City WFC,1,1
+WSL,2024-05-05,Manchester City WFC,Arsenal WFC,1,2
+WSL,2024-04-28,Everton LFC,Arsenal WFC,1,1
+WSL,2024-04-28,Tottenham Hotspur Women,Brighton & Hove Albion WFC,1,1
+WSL,2024-04-20,Bristol City WFC,Liverpool WFC,0,1
+WSL,2024-03-31,West Ham United LFC,Brighton & Hove Albion WFC,0,0
+WSL,2024-03-30,Aston Villa W,Leicester City WFC,2,2
+WSL,2024-03-24,West Ham United LFC,Chelsea FCW,0,2
+WSL,2024-03-24,Bristol City WFC,Tottenham Hotspur Women,0,1
+WSL,2024-03-17,Tottenham Hotspur Women,Leicester City WFC,1,0
+WSL,2024-03-03,Leicester City WFC,Chelsea FCW,0,4
+WSL,2024-03-02,Manchester City WFC,Everton LFC,2,1
+WSL,2024-03-03,Arsenal WFC,Tottenham Hotspur Women,1,0
+WSL,2024-02-18,Leicester City WFC,Bristol City WFC,5,2
+WSL,2024-02-18,Tottenham Hotspur Women,Aston Villa W,1,2
+WSL,2024-02-18,Everton LFC,West Ham United LFC,2,0
+WSL,2024-02-04,Manchester United W,Brighton & Hove Albion WFC,2,0
+WSL,2024-02-04,Manchester City WFC,Leicester City WFC,2,0
+WSL,2024-01-28,Manchester United W,Aston Villa W,2,1
+WSL,2024-01-28,Tottenham Hotspur Women,Manchester City WFC,0,2
+WSL,2024-01-28,Bristol City WFC,West Ham United LFC,1,2
+WSL,2024-01-27,Brighton & Hove Albion WFC,Chelsea FCW,0,3
+WSL,2024-01-21,Manchester City WFC,Liverpool WFC,5,1
+WSL,2024-01-19,Leicester City WFC,Aston Villa W,0,1
+WSL,2024-01-21,West Ham United LFC,Tottenham Hotspur Women,3,4
+WSL,2023-12-17,Everton LFC,Manchester City WFC,1,4
+WSL,2023-12-17,Leicester City WFC,West Ham United LFC,1,1
+WSL,2023-12-10,Tottenham Hotspur Women,Manchester United W,0,4
+WSL,2023-12-10,Liverpool WFC,Bristol City WFC,1,1
+WSL,2023-11-26,Manchester City WFC,Tottenham Hotspur Women,7,0
+WSL,2023-11-26,Arsenal WFC,West Ham United LFC,3,0
+WSL,2023-11-26,Aston Villa W,Everton LFC,1,2
+WSL,2023-11-26,Liverpool WFC,Brighton & Hove Albion WFC,4,0
+WSL,2023-11-19,Manchester United W,Manchester City WFC,1,3
+WSL,2023-11-19,Brighton & Hove Albion WFC,Arsenal WFC,0,3
+WSL,2023-11-19,West Ham United LFC,Aston Villa W,2,3
+WSL,2023-11-19,Leicester City WFC,Tottenham Hotspur Women,1,1
+WSL,2023-11-19,Everton LFC,Bristol City WFC,2,2
+WSL,2023-11-18,Chelsea FCW,Liverpool WFC,5,1
+WSL,2023-11-12,Tottenham Hotspur Women,Liverpool WFC,1,1
+WSL,2023-11-12,Leicester City WFC,Arsenal WFC,2,6
+WSL,2023-11-12,Manchester United W,West Ham United LFC,5,0
+WSL,2023-11-12,Everton LFC,Chelsea FCW,0,3
+WSL,2023-11-12,Manchester City WFC,Brighton & Hove Albion WFC,0,1
+WSL,2023-11-12,Bristol City WFC,Aston Villa W,0,2
+WSL,2023-11-05,West Ham United LFC,Bristol City WFC,2,3
+WSL,2023-11-05,Tottenham Hotspur Women,Everton LFC,1,1
+WSL,2023-11-05,Liverpool WFC,Leicester City WFC,2,1
+WSL,2023-11-05,Arsenal WFC,Manchester City WFC,2,1
+WSL,2023-10-15,Liverpool WFC,Everton LFC,0,1
+WSL,2023-10-01,Chelsea FCW,Tottenham Hotspur Women,2,1
+WSL,2023-10-01,Aston Villa W,Manchester United W,1,2
+WSL,2023-10-01,Arsenal WFC,Liverpool WFC,0,1
+WSL,2023-10-01,Everton LFC,Brighton & Hove Albion WFC,1,2
+WSL,2023-10-06,Manchester United W,Arsenal WFC,2,2
+Frauen Bundesliga,2023-11-04,Hoffenheim W,SC Freiburg,2,3
+Frauen Bundesliga,2024-03-09,Hoffenheim W,Nürnberg W,2,0
+Frauen Bundesliga,2024-03-15,Hoffenheim W,VfL Wolfsburg WFC,2,1
+Frauen Bundesliga,2023-11-06,SV Werder Bremen,Eintracht Frankfurt W,0,1
+Frauen Bundesliga,2023-12-10,Eintracht Frankfurt W,Hoffenheim W,3,1
+Frauen Bundesliga,2023-10-22,RB Leipzig W,Bayern München W,0,3
+Frauen Bundesliga,2024-01-27,Bayern München W,Hoffenheim W,1,0
+Frauen Bundesliga,2023-12-11,Bayern München W,TSV Bayer 04 Leverkusen,3,0
+Frauen Bundesliga,2023-10-14,Bayern München W,Eintracht Frankfurt W,0,0
+Frauen Bundesliga,2024-02-10,Köln,Bayern München W,0,5
+Frauen Bundesliga,2024-03-09,Eintracht Frankfurt W,Bayern München W,1,2
+Frauen Bundesliga,2023-11-19,SV Werder Bremen,Bayern München W,0,2
+Frauen Bundesliga,2023-11-12,Bayern München W,Duisburg WFC,2,0
+Frauen Bundesliga,2023-11-05,Bayern München W,VfL Wolfsburg WFC,2,1
+Frauen Bundesliga,2024-03-16,Bayern München W,RB Leipzig W,5,0
+Frauen Bundesliga,2023-10-02,Bayern München W,Köln,2,0
+Frauen Bundesliga,2023-12-17,Nürnberg W,Bayern München W,1,1
+Frauen Bundesliga,2023-10-08,SGS Essen 19/68,Bayern München W,0,2
+Frauen Bundesliga,2024-02-04,TSV Bayer 04 Leverkusen,VfL Wolfsburg WFC,1,1
+Frauen Bundesliga,2024-02-18,TSV Bayer 04 Leverkusen,Hoffenheim W,1,2
+Frauen Bundesliga,2024-02-10,Hoffenheim W,SV Werder Bremen,1,1
+Frauen Bundesliga,2024-02-17,Nürnberg W,VfL Wolfsburg WFC,1,9
+Frauen Bundesliga,2024-05-20,TSV Bayer 04 Leverkusen,SV Werder Bremen,2,3
+Frauen Bundesliga,2024-05-20,Köln,Eintracht Frankfurt W,0,1
+Frauen Bundesliga,2024-05-20,VfL Wolfsburg WFC,SGS Essen 19/68,6,0
+Frauen Bundesliga,2024-05-20,Nürnberg W,Duisburg WFC,2,1
+Frauen Bundesliga,2024-05-12,Bayern München W,Nürnberg W,4,0
+Frauen Bundesliga,2024-05-05,SV Werder Bremen,Duisburg WFC,4,2
+Frauen Bundesliga,2024-05-05,SC Freiburg,SGS Essen 19/68,0,1
+Frauen Bundesliga,2024-04-21,Köln,SC Freiburg,2,0
+Frauen Bundesliga,2024-02-11,VfL Wolfsburg WFC,Eintracht Frankfurt W,3,0
+Frauen Bundesliga,2024-04-22,Bayern München W,SV Werder Bremen,3,0
+Frauen Bundesliga,2024-04-19,RB Leipzig W,TSV Bayer 04 Leverkusen,1,0
+Frauen Bundesliga,2024-04-15,Hoffenheim W,Köln,1,1
+Frauen Bundesliga,2024-04-14,Duisburg WFC,Bayern München W,1,5
+Frauen Bundesliga,2024-05-06,Nürnberg W,RB Leipzig W,0,1
+Frauen Bundesliga,2024-04-13,TSV Bayer 04 Leverkusen,Eintracht Frankfurt W,2,0
+Frauen Bundesliga,2024-05-11,SGS Essen 19/68,Köln,2,1
+Frauen Bundesliga,2024-05-13,Eintracht Frankfurt W,SC Freiburg,4,2
+Frauen Bundesliga,2024-05-11,Duisburg WFC,TSV Bayer 04 Leverkusen,1,3
+Frauen Bundesliga,2024-03-23,VfL Wolfsburg WFC,Bayern München W,0,4
+Frauen Bundesliga,2024-04-20,Eintracht Frankfurt W,Nürnberg W,4,1
+Frauen Bundesliga,2024-04-12,SV Werder Bremen,RB Leipzig W,1,1
+Frauen Bundesliga,2024-04-13,SC Freiburg,VfL Wolfsburg WFC,1,4
+Frauen Bundesliga,2024-03-17,Nürnberg W,SC Freiburg,0,0
+Frauen Bundesliga,2024-03-17,Duisburg WFC,Eintracht Frankfurt W,1,2
+Frauen Bundesliga,2024-03-08,SGS Essen 19/68,Duisburg WFC,4,1
+Frauen Bundesliga,2024-02-16,RB Leipzig W,Eintracht Frankfurt W,2,1
+Frauen Bundesliga,2024-03-16,SV Werder Bremen,SGS Essen 19/68,0,0
+Frauen Bundesliga,2024-01-26,SV Werder Bremen,TSV Bayer 04 Leverkusen,2,1
+Frauen Bundesliga,2024-02-05,Bayern München W,SC Freiburg,4,0
+Frauen Bundesliga,2024-02-03,SV Werder Bremen,Nürnberg W,4,0
+Frauen Bundesliga,2023-11-12,VfL Wolfsburg WFC,SC Freiburg,4,0
+Frauen Bundesliga,2023-12-08,RB Leipzig W,Nürnberg W,0,0
+Frauen Bundesliga,2023-12-18,VfL Wolfsburg WFC,SV Werder Bremen,1,0
+Frauen Bundesliga,2023-12-16,SC Freiburg,Eintracht Frankfurt W,0,4
+Frauen Bundesliga,2023-12-16,Köln,SGS Essen 19/68,0,1
+Frauen Bundesliga,2023-12-09,Köln,VfL Wolfsburg WFC,1,4
+Frauen Bundesliga,2023-11-11,SGS Essen 19/68,Nürnberg W,5,0
+Frauen Bundesliga,2023-11-05,Nürnberg W,Köln,1,3
+Frauen Bundesliga,2023-11-10,Eintracht Frankfurt W,TSV Bayer 04 Leverkusen,2,2
+Frauen Bundesliga,2023-11-18,Nürnberg W,Eintracht Frankfurt W,0,2
+Frauen Bundesliga,2023-11-13,Köln,Hoffenheim W,1,2
+Frauen Bundesliga,2023-10-14,SV Werder Bremen,Köln,3,0
+Frauen Bundesliga,2023-10-21,SGS Essen 19/68,SV Werder Bremen,1,1
+Frauen Bundesliga,2023-10-22,Eintracht Frankfurt W,Duisburg WFC,5,1
+Frauen Bundesliga,2023-10-22,VfL Wolfsburg WFC,Hoffenheim W,2,2
+Frauen Bundesliga,2023-10-21,SC Freiburg,Nürnberg W,0,2
+Frauen Bundesliga,2023-10-13,Nürnberg W,Hoffenheim W,0,3
+Frauen Bundesliga,2023-10-08,SC Freiburg,SV Werder Bremen,2,1
+Frauen Bundesliga,2023-12-15,TSV Bayer 04 Leverkusen,Duisburg WFC,4,1
+Frauen Bundesliga,2023-10-07,Eintracht Frankfurt W,RB Leipzig W,3,1
+Frauen Bundesliga,2023-10-07,Köln,Duisburg WFC,4,1
+Frauen Bundesliga,2023-10-01,Duisburg WFC,SC Freiburg,2,2
+Frauen Bundesliga,2023-09-30,SV Werder Bremen,Hoffenheim W,1,3
+Frauen Bundesliga,2023-10-01,Eintracht Frankfurt W,VfL Wolfsburg WFC,2,4
+Frauen Bundesliga,2024-05-20,SC Freiburg,RB Leipzig W,2,1
+Frauen Bundesliga,2024-05-20,Hoffenheim W,Bayern München W,1,4
+Frauen Bundesliga,2024-05-12,SV Werder Bremen,VfL Wolfsburg WFC,0,3
+Frauen Bundesliga,2024-05-10,RB Leipzig W,Hoffenheim W,3,0
+Frauen Bundesliga,2024-05-04,TSV Bayer 04 Leverkusen,Bayern München W,1,2
+Frauen Bundesliga,2024-05-03,VfL Wolfsburg WFC,Köln,5,1
+Frauen Bundesliga,2024-05-04,Hoffenheim W,Eintracht Frankfurt W,1,3
+Frauen Bundesliga,2024-04-21,Duisburg WFC,VfL Wolfsburg WFC,1,4
+Frauen Bundesliga,2024-04-20,SGS Essen 19/68,Hoffenheim W,2,1
+Frauen Bundesliga,2024-04-14,Nürnberg W,SGS Essen 19/68,0,4
+Frauen Bundesliga,2024-03-25,Eintracht Frankfurt W,SV Werder Bremen,2,0
+Frauen Bundesliga,2024-03-24,RB Leipzig W,Duisburg WFC,3,0
+Frauen Bundesliga,2024-03-22,SC Freiburg,Hoffenheim W,2,4
+Frauen Bundesliga,2024-03-23,Köln,Nürnberg W,3,4
+Frauen Bundesliga,2024-03-24,SGS Essen 19/68,TSV Bayer 04 Leverkusen,0,0
+Frauen Bundesliga,2024-03-18,TSV Bayer 04 Leverkusen,Köln,2,0
+Frauen Bundesliga,2024-03-11,VfL Wolfsburg WFC,RB Leipzig W,4,0
+Frauen Bundesliga,2024-03-10,Köln,SV Werder Bremen,2,1
+Frauen Bundesliga,2024-03-10,SC Freiburg,TSV Bayer 04 Leverkusen,0,0
+Frauen Bundesliga,2024-02-18,Bayern München W,SGS Essen 19/68,2,0
+Frauen Bundesliga,2024-02-18,Duisburg WFC,Köln,0,0
+Frauen Bundesliga,2024-02-17,SV Werder Bremen,SC Freiburg,0,3
+Frauen Bundesliga,2024-02-12,Nürnberg W,TSV Bayer 04 Leverkusen,1,2
+Frauen Bundesliga,2024-02-09,SGS Essen 19/68,RB Leipzig W,4,4
+Frauen Bundesliga,2024-02-11,SC Freiburg,Duisburg WFC,1,1
+Frauen Bundesliga,2024-02-02,Duisburg WFC,Hoffenheim W,0,2
+Frauen Bundesliga,2024-02-03,RB Leipzig W,Köln,2,1
+Frauen Bundesliga,2024-02-04,Eintracht Frankfurt W,SGS Essen 19/68,1,0
+Frauen Bundesliga,2024-01-28,Eintracht Frankfurt W,Köln,1,0
+Frauen Bundesliga,2024-01-29,SGS Essen 19/68,VfL Wolfsburg WFC,1,3
+Frauen Bundesliga,2024-01-27,RB Leipzig W,SC Freiburg,0,2
+Frauen Bundesliga,2024-01-28,Duisburg WFC,Nürnberg W,1,2
+Frauen Bundesliga,2023-12-17,Hoffenheim W,RB Leipzig W,2,1
+Frauen Bundesliga,2023-12-10,Duisburg WFC,SV Werder Bremen,0,2
+Frauen Bundesliga,2023-12-09,SGS Essen 19/68,SC Freiburg,0,1
+Frauen Bundesliga,2023-11-19,TSV Bayer 04 Leverkusen,RB Leipzig W,1,1
+Frauen Bundesliga,2023-11-17,Hoffenheim W,SGS Essen 19/68,0,3
+Frauen Bundesliga,2023-11-20,SC Freiburg,Köln,3,3
+Frauen Bundesliga,2023-11-18,VfL Wolfsburg WFC,Duisburg WFC,2,0
+Frauen Bundesliga,2023-11-11,RB Leipzig W,SV Werder Bremen,0,5
+Frauen Bundesliga,2023-11-04,TSV Bayer 04 Leverkusen,SGS Essen 19/68,0,0
+Frauen Bundesliga,2023-11-03,Duisburg WFC,RB Leipzig W,1,1
+Frauen Bundesliga,2023-10-20,Köln,TSV Bayer 04 Leverkusen,0,1
+Frauen Bundesliga,2023-10-16,Duisburg WFC,SGS Essen 19/68,0,1
+Frauen Bundesliga,2023-10-15,TSV Bayer 04 Leverkusen,SC Freiburg,3,0
+Frauen Bundesliga,2023-10-15,RB Leipzig W,VfL Wolfsburg WFC,0,2
+Frauen Bundesliga,2023-10-09,Hoffenheim W,TSV Bayer 04 Leverkusen,2,2
+Frauen Bundesliga,2023-10-06,VfL Wolfsburg WFC,Nürnberg W,1,0
+Frauen Bundesliga,2023-09-30,TSV Bayer 04 Leverkusen,Nürnberg W,6,0
+Frauen Bundesliga,2023-09-29,RB Leipzig W,SGS Essen 19/68,3,2
+Frauen Bundesliga,2023-09-17,SGS Essen 19/68,Eintracht Frankfurt W,2,0
+Frauen Bundesliga,2023-09-17,VfL Wolfsburg WFC,TSV Bayer 04 Leverkusen,3,0
+Frauen Bundesliga,2023-09-17,Köln,RB Leipzig W,2,1
+Frauen Bundesliga,2023-09-16,Nürnberg W,SV Werder Bremen,1,5
+Frauen Bundesliga,2023-09-16,Hoffenheim W,Duisburg WFC,9,0
+Frauen Bundesliga,2023-09-15,SC Freiburg,Bayern München W,2,2
+Liga F,2024-02-18,Real Madrid CF W,Costa Adeje Tenerife,2,1
+Liga F,2023-12-09,Real Madrid CF W,Sevilla FC,1,3
+Liga F,2024-03-16,Real Madrid CF W,SD Eibar,1,0
+Liga F,2024-03-24,Real Madrid CF W,Barcelona WFC,0,3
+Liga F,2024-01-07,Real Madrid CF W,Madrid CFF,2,1
+Liga F,2024-06-09,Real Madrid CF W,Athletic Club Bilbao,1,0
+Liga F,2023-12-16,Atletico Madrid W,Real Sociedad de Fútbol,1,1
+Liga F,2023-10-15,Atletico Madrid W,Barcelona WFC,0,1
+Liga F,2023-10-07,Atletico Madrid W,Sevilla FC,2,1
+Liga F,2023-11-05,Costa Adeje Tenerife,Atletico Madrid W,2,1
+Liga F,2023-09-30,Levante UD Femenino,Atletico Madrid W,1,1
+Liga F,2023-12-10,Real Betis Balompié,Atletico Madrid W,0,2
+Liga F,2023-11-19,Madrid CFF,Atletico Madrid W,1,4
+Liga F,2024-01-27,Athletic Club Bilbao,Real Madrid CF W,0,1
+Liga F,2024-01-07,Valencia CF,Atletico Madrid W,1,6
+Liga F,2024-01-27,Valencia CF,Costa Adeje Tenerife,1,1
+Liga F,2024-06-09,Villarreal,CD Sporting de Huelva,2,0
+Liga F,2023-11-04,Valencia CF,CD Sporting de Huelva,2,0
+Liga F,2024-06-14,CD Sporting de Huelva,Real Madrid CF W,1,4
+Liga F,2024-06-15,SD Eibar,Granada W,0,2
+Liga F,2024-06-15,Real Sociedad de Fútbol,FC Levante Badalona,2,2
+Liga F,2024-06-15,Atletico Madrid W,Villarreal,1,0
+Liga F,2024-06-15,Real Betis Balompié,Costa Adeje Tenerife,1,0
+Liga F,2024-05-25,CD Sporting de Huelva,Granada W,2,1
+Liga F,2024-05-12,Madrid CFF,Valencia CF,6,1
+Liga F,2024-05-25,Levante UD Femenino,Villarreal,2,1
+Liga F,2024-05-24,Athletic Club Bilbao,Costa Adeje Tenerife,4,1
+Liga F,2024-05-10,Villarreal,SD Eibar,1,1
+Liga F,2024-05-04,Athletic Club Bilbao,Villarreal,1,0
+Liga F,2024-05-04,Atletico Madrid W,Costa Adeje Tenerife,1,0
+Liga F,2024-04-27,Villarreal,Granada W,1,2
+Liga F,2024-04-27,Sevilla FC,Levante UD Femenino,1,3
+Liga F,2024-05-11,FC Levante Badalona,Levante UD Femenino,1,1
+Liga F,2024-05-11,Granada W,Real Betis Balompié,2,3
+Liga F,2024-05-10,Barcelona WFC,Athletic Club Bilbao,7,0
+Liga F,2024-04-21,Atletico Madrid W,Real Betis Balompié,5,1
+Liga F,2024-04-20,Madrid CFF,Athletic Club Bilbao,2,1
+Liga F,2024-04-20,Granada W,Costa Adeje Tenerife,2,1
+Liga F,2024-04-20,Levante UD Femenino,Real Madrid CF W,2,4
+Liga F,2024-04-13,SD Eibar,Sevilla FC,3,0
+Liga F,2024-04-14,Valencia CF,Levante UD Femenino,1,1
+Liga F,2024-04-13,Real Sociedad de Fútbol,CD Sporting de Huelva,1,1
+Liga F,2024-04-13,Barcelona WFC,Villarreal,5,1
+Liga F,2024-05-04,Granada W,Barcelona WFC,1,4
+Liga F,2024-04-27,Costa Adeje Tenerife,Valencia CF,1,0
+Liga F,2024-03-16,CD Sporting de Huelva,Levante UD Femenino,1,1
+Liga F,2024-03-31,Granada W,Madrid CFF,3,0
+Liga F,2024-03-31,CD Sporting de Huelva,Costa Adeje Tenerife,1,2
+Liga F,2024-03-23,Real Sociedad de Fútbol,Athletic Club Bilbao,0,1
+Liga F,2024-03-17,Granada W,Atletico Madrid W,0,1
+Liga F,2024-03-17,Athletic Club Bilbao,Valencia CF,2,0
+Liga F,2024-03-17,Barcelona WFC,Costa Adeje Tenerife,7,0
+Liga F,2024-03-23,Costa Adeje Tenerife,Sevilla FC,5,0
+Liga F,2024-03-09,Madrid CFF,SD Eibar,1,2
+Liga F,2024-03-10,Atletico Madrid W,CD Sporting de Huelva,1,0
+Liga F,2024-03-10,Real Sociedad de Fútbol,Barcelona WFC,1,7
+Liga F,2024-03-30,Villarreal,Real Madrid CF W,0,2
+Liga F,2024-03-30,Sevilla FC,Real Sociedad de Fútbol,4,2
+Liga F,2024-03-23,Levante UD Femenino,Real Betis Balompié,7,0
+Liga F,2024-03-30,Atletico Madrid W,Valencia CF,1,0
+Liga F,2024-03-09,FC Levante Badalona,Granada W,1,2
+Liga F,2024-03-09,Sevilla FC,Real Madrid CF W,0,1
+Liga F,2024-02-04,Barcelona WFC,CD Sporting de Huelva,4,0
+Liga F,2024-02-03,Villarreal,Real Betis Balompié,2,1
+Liga F,2024-02-03,Granada W,Athletic Club Bilbao,2,0
+Liga F,2024-01-27,CD Sporting de Huelva,Villarreal,0,1
+Liga F,2024-01-28,Levante UD Femenino,Granada W,2,2
+Liga F,2024-01-28,Real Sociedad de Fútbol,Madrid CFF,1,1
+Liga F,2024-01-20,FC Levante Badalona,Real Sociedad de Fútbol,0,2
+Liga F,2024-01-21,Granada W,CD Sporting de Huelva,0,1
+Liga F,2024-02-03,Real Madrid CF W,Valencia CF,7,1
+Liga F,2023-10-01,Costa Adeje Tenerife,Real Madrid CF W,1,2
+Liga F,2023-10-15,Costa Adeje Tenerife,Real Betis Balompié,1,0
+Liga F,2024-01-21,Costa Adeje Tenerife,Athletic Club Bilbao,1,1
+Liga F,2024-01-07,CD Sporting de Huelva,Sevilla FC,1,3
+Liga F,2024-01-27,FC Levante Badalona,Atletico Madrid W,1,1
+Liga F,2024-01-20,Madrid CFF,Real Betis Balompié,3,1
+Liga F,2024-02-14,Barcelona WFC,Levante UD Femenino,1,1
+Liga F,2024-02-14,Atletico Madrid W,Real Madrid CF W,1,1
+Liga F,2024-01-20,Sevilla FC,Villarreal,3,1
+Liga F,2024-01-06,Barcelona WFC,FC Levante Badalona,9,1
+Liga F,2023-12-17,FC Levante Badalona,Real Madrid CF W,0,2
+Liga F,2023-12-17,Granada W,Valencia CF,0,1
+Liga F,2023-12-10,Athletic Club Bilbao,Levante UD Femenino,1,0
+Liga F,2023-12-09,Costa Adeje Tenerife,Granada W,2,0
+Liga F,2023-12-16,SD Eibar,Real Betis Balompié,3,2
+Liga F,2023-12-16,Madrid CFF,Villarreal,2,0
+Liga F,2023-12-09,CD Sporting de Huelva,Real Sociedad de Fútbol,1,2
+Liga F,2023-11-26,Atletico Madrid W,Granada W,2,0
+Liga F,2023-11-25,Sevilla FC,Real Betis Balompié,6,0
+Liga F,2023-11-19,Real Betis Balompié,FC Levante Badalona,1,0
+Liga F,2023-11-11,Atletico Madrid W,SD Eibar,3,0
+Liga F,2023-10-22,FC Levante Badalona,Sevilla FC,1,2
+Liga F,2023-10-21,Real Betis Balompié,Valencia CF,2,2
+Liga F,2023-11-10,Real Madrid CF W,Real Sociedad de Fútbol,7,1
+Liga F,2023-11-04,Real Betis Balompié,Athletic Club Bilbao,1,0
+Liga F,2023-11-04,Real Sociedad de Fútbol,Villarreal,1,0
+Liga F,2023-11-11,CD Sporting de Huelva,Real Betis Balompié,1,3
+Liga F,2023-11-18,Real Sociedad de Fútbol,Sevilla FC,1,2
+Liga F,2023-11-18,Costa Adeje Tenerife,Levante UD Femenino,0,1
+Liga F,2023-11-18,Valencia CF,Athletic Club Bilbao,1,2
+Liga F,2023-11-04,SD Eibar,Real Madrid CF W,0,1
+Liga F,2023-11-18,SD Eibar,CD Sporting de Huelva,1,0
+Liga F,2023-10-14,Real Sociedad de Fútbol,SD Eibar,3,1
+Liga F,2023-10-21,Barcelona WFC,Granada W,6,1
+Liga F,2024-06-16,Athletic Club Bilbao,Sevilla FC,2,1
+Liga F,2024-06-15,Levante UD Femenino,Madrid CFF,3,0
+Liga F,2024-06-16,Valencia CF,Barcelona WFC,0,3
+Liga F,2024-06-09,FC Levante Badalona,Valencia CF,3,0
+Liga F,2024-06-09,Granada W,Levante UD Femenino,0,3
+Liga F,2024-06-09,Madrid CFF,Real Sociedad de Fútbol,2,3
+Liga F,2024-06-09,Barcelona WFC,Real Betis Balompié,5,1
+Liga F,2024-06-09,Costa Adeje Tenerife,SD Eibar,1,1
+Liga F,2024-06-09,Sevilla FC,Atletico Madrid W,1,1
+Liga F,2024-05-26,Valencia CF,Sevilla FC,3,1
+Liga F,2024-05-26,Real Sociedad de Fútbol,Real Madrid CF W,1,2
+Liga F,2024-05-14,SD Eibar,Barcelona WFC,0,4
+Liga F,2024-05-26,Real Betis Balompié,Madrid CFF,0,0
+Liga F,2024-05-24,Atletico Madrid W,FC Levante Badalona,3,1
+Liga F,2024-05-12,Costa Adeje Tenerife,Real Sociedad de Fútbol,0,1
+Liga F,2024-05-11,Real Madrid CF W,Atletico Madrid W,2,3
+Liga F,2024-05-12,Sevilla FC,CD Sporting de Huelva,2,0
+Liga F,2024-05-04,Valencia CF,SD Eibar,0,2
+Liga F,2024-05-05,CD Sporting de Huelva,FC Levante Badalona,1,2
+Liga F,2024-05-05,Real Betis Balompié,Sevilla FC,1,1
+Liga F,2024-05-05,Madrid CFF,Real Madrid CF W,0,1
+Liga F,2024-05-05,Levante UD Femenino,Real Sociedad de Fútbol,4,3
+Liga F,2024-04-28,Real Madrid CF W,FC Levante Badalona,2,1
+Liga F,2024-04-28,Real Sociedad de Fútbol,Atletico Madrid W,0,2
+Liga F,2024-04-28,SD Eibar,Athletic Club Bilbao,0,2
+Liga F,2024-04-27,Real Betis Balompié,CD Sporting de Huelva,3,1
+Liga F,2024-05-01,Barcelona WFC,Madrid CFF,8,0
+Liga F,2024-04-21,Villarreal,Sevilla FC,1,2
+Liga F,2024-04-20,CD Sporting de Huelva,SD Eibar,0,1
+Liga F,2024-04-21,Valencia CF,Real Sociedad de Fútbol,3,0
+Liga F,2024-04-24,FC Levante Badalona,Barcelona WFC,2,4
+Liga F,2024-04-13,FC Levante Badalona,Real Betis Balompié,1,2
+Liga F,2024-04-14,Costa Adeje Tenerife,Madrid CFF,2,2
+Liga F,2024-04-14,Real Madrid CF W,Granada W,5,0
+Liga F,2024-04-14,Athletic Club Bilbao,Atletico Madrid W,1,0
+Liga F,2024-03-31,Levante UD Femenino,Barcelona WFC,0,5
+Liga F,2024-03-30,Real Betis Balompié,SD Eibar,0,0
+Liga F,2024-03-31,Athletic Club Bilbao,FC Levante Badalona,4,1
+Liga F,2024-03-23,Valencia CF,Granada W,4,1
+Liga F,2024-03-24,SD Eibar,Atletico Madrid W,1,1
+Liga F,2024-03-24,Madrid CFF,CD Sporting de Huelva,2,1
+Liga F,2024-03-24,FC Levante Badalona,Villarreal,1,1
+Liga F,2024-03-16,Villarreal,Madrid CFF,1,4
+Liga F,2024-03-16,Sevilla FC,FC Levante Badalona,3,0
+Liga F,2024-03-17,Real Betis Balompié,Real Sociedad de Fútbol,0,0
+Liga F,2024-03-09,Costa Adeje Tenerife,Villarreal,1,1
+Liga F,2024-03-10,Valencia CF,Real Betis Balompié,2,2
+Liga F,2024-03-10,Levante UD Femenino,Athletic Club Bilbao,1,2
+Liga F,2024-02-17,CD Sporting de Huelva,Valencia CF,1,3
+Liga F,2024-02-17,Villarreal,Real Sociedad de Fútbol,1,1
+Liga F,2024-02-18,SD Eibar,Levante UD Femenino,0,0
+Liga F,2024-02-17,Granada W,Sevilla FC,2,2
+Liga F,2024-02-18,Barcelona WFC,Atletico Madrid W,2,0
+Liga F,2024-02-17,Athletic Club Bilbao,Real Betis Balompié,1,0
+Liga F,2024-02-18,Madrid CFF,FC Levante Badalona,2,1
+Liga F,2024-02-11,Atletico Madrid W,Madrid CFF,1,1
+Liga F,2024-02-11,Levante UD Femenino,Costa Adeje Tenerife,1,0
+Liga F,2024-02-11,Real Betis Balompié,Real Madrid CF W,1,4
+Liga F,2024-02-11,CD Sporting de Huelva,Athletic Club Bilbao,1,2
+Liga F,2024-02-10,Sevilla FC,Barcelona WFC,0,3
+Liga F,2024-02-11,Real Sociedad de Fútbol,Granada W,1,1
+Liga F,2024-02-10,FC Levante Badalona,SD Eibar,1,1
+Liga F,2024-02-10,Valencia CF,Villarreal,0,1
+Liga F,2024-02-04,Costa Adeje Tenerife,FC Levante Badalona,1,1
+Liga F,2024-02-04,SD Eibar,Real Sociedad de Fútbol,0,2
+Liga F,2024-02-03,Madrid CFF,Sevilla FC,3,3
+Liga F,2024-02-03,Atletico Madrid W,Levante UD Femenino,0,1
+Liga F,2024-01-28,Real Betis Balompié,Barcelona WFC,0,6
+Liga F,2024-01-28,Sevilla FC,SD Eibar,3,0
+Liga F,2024-01-21,SD Eibar,Valencia CF,1,0
+Liga F,2024-01-07,Real Betis Balompié,Granada W,2,3
+Liga F,2024-01-07,Athletic Club Bilbao,SD Eibar,2,0
+Liga F,2024-01-06,Villarreal,Levante UD Femenino,0,5
+Liga F,2024-01-07,Real Sociedad de Fútbol,Costa Adeje Tenerife,3,3
+Liga F,2023-12-17,Costa Adeje Tenerife,Barcelona WFC,0,2
+Liga F,2023-12-17,Sevilla FC,Athletic Club Bilbao,1,1
+Liga F,2023-12-16,Levante UD Femenino,CD Sporting de Huelva,2,0
+Liga F,2023-12-09,Barcelona WFC,SD Eibar,5,0
+Liga F,2023-12-10,Valencia CF,Madrid CFF,3,4
+Liga F,2023-12-10,Villarreal,FC Levante Badalona,2,2
+Liga F,2023-11-26,Athletic Club Bilbao,Barcelona WFC,0,4
+Liga F,2023-11-25,Villarreal,Costa Adeje Tenerife,1,1
+Liga F,2023-11-25,Levante UD Femenino,SD Eibar,3,0
+Liga F,2023-11-25,Real Sociedad de Fútbol,Valencia CF,2,0
+Liga F,2023-11-26,Real Madrid CF W,CD Sporting de Huelva,5,2
+Liga F,2023-11-26,FC Levante Badalona,Madrid CFF,3,4
+Liga F,2023-11-19,Barcelona WFC,Real Madrid CF W,5,0
+Liga F,2023-11-19,Granada W,Villarreal,1,2
+Liga F,2023-11-12,Athletic Club Bilbao,Madrid CFF,1,2
+Liga F,2023-11-12,Sevilla FC,Granada W,1,0
+Liga F,2023-11-11,Villarreal,Barcelona WFC,0,6
+Liga F,2023-11-12,Levante UD Femenino,Valencia CF,3,1
+Liga F,2023-11-12,FC Levante Badalona,Costa Adeje Tenerife,3,1
+Liga F,2023-11-05,Madrid CFF,Levante UD Femenino,0,1
+Liga F,2023-11-05,Barcelona WFC,Sevilla FC,8,0
+Liga F,2023-11-05,Granada W,FC Levante Badalona,0,1
+Liga F,2023-10-22,Athletic Club Bilbao,Real Sociedad de Fútbol,2,1
+Liga F,2023-10-22,Real Madrid CF W,Levante UD Femenino,1,2
+Liga F,2023-10-21,CD Sporting de Huelva,Atletico Madrid W,0,2
+Liga F,2023-10-21,SD Eibar,Villarreal,0,0
+Liga F,2023-10-22,Madrid CFF,Costa Adeje Tenerife,3,2
+Liga F,2023-10-15,CD Sporting de Huelva,Madrid CFF,1,3
+Liga F,2023-10-15,Levante UD Femenino,FC Levante Badalona,1,1
+Liga F,2023-10-14,Villarreal,Athletic Club Bilbao,3,0
+Liga F,2023-10-14,Sevilla FC,Valencia CF,1,2
+Liga F,2023-10-14,Granada W,Real Madrid CF W,2,5
+Liga F,2023-10-09,Valencia CF,FC Levante Badalona,1,1
+Liga F,2023-10-07,Real Madrid CF W,Villarreal,1,0
+Liga F,2023-10-08,Real Betis Balompié,Levante UD Femenino,0,4
+Liga F,2023-10-08,Barcelona WFC,Real Sociedad de Fútbol,3,0
+Liga F,2023-10-09,Athletic Club Bilbao,CD Sporting de Huelva,3,0
+Liga F,2023-10-08,SD Eibar,Costa Adeje Tenerife,0,1
+Liga F,2023-10-08,Madrid CFF,Granada W,1,0
+Liga F,2023-10-01,FC Levante Badalona,Athletic Club Bilbao,2,1
+Liga F,2023-10-01,CD Sporting de Huelva,Barcelona WFC,1,2
+Liga F,2023-10-01,Real Sociedad de Fútbol,Real Betis Balompié,2,1
+Liga F,2023-09-30,Sevilla FC,Madrid CFF,1,5
+Liga F,2023-09-30,Granada W,SD Eibar,1,2
+Liga F,2023-09-30,Villarreal,Valencia CF,1,2
+Liga F,2023-09-17,Levante UD Femenino,Sevilla FC,2,0
+Liga F,2023-09-17,Granada W,Real Sociedad de Fútbol,2,1
+Liga F,2023-09-17,Costa Adeje Tenerife,CD Sporting de Huelva,2,0
+Liga F,2023-09-16,Madrid CFF,Barcelona WFC,0,2
+Liga F,2023-09-16,SD Eibar,FC Levante Badalona,1,2
+Liga F,2023-09-16,Atletico Madrid W,Athletic Club Bilbao,3,0
+Liga F,2023-09-16,Real Betis Balompié,Villarreal,1,0
+Liga F,2023-09-15,Valencia CF,Real Madrid CF W,0,2
+Liga F,2023-10-03,Villarreal,Atletico Madrid W,1,3
+Liga F,2023-10-05,FC Levante Badalona,CD Sporting de Huelva,1,1
+Liga F,2023-10-04,Real Sociedad de Fútbol,Levante UD Femenino,1,1
+Liga F,2023-10-05,Barcelona WFC,Valencia CF,6,0
+Liga F,2023-10-04,Athletic Club Bilbao,Granada W,1,0
+Liga F,2023-10-04,SD Eibar,Madrid CFF,1,6
+Liga F,2023-10-04,Real Madrid CF W,Real Betis Balompié,5,1
+Liga F,2023-10-04,Sevilla FC,Costa Adeje Tenerife,5,1
+Serie A Women,2023-09-16,Pomigliano,Juventus W,2,3
+Serie A Women,2024-04-27,Fiorentina W,Sassuolo W,4,4
+Serie A Women,2024-04-20,Juventus W,Sassuolo W,2,1
+Serie A Women,2024-03-30,Juventus W,Fiorentina W,4,0
+Serie A Women,2024-05-18,Sassuolo W,Juventus W,2,3
+Serie A Women,2024-05-05,Sampdoria W,Napoli W,2,0
+Serie A Women,2023-11-26,Sampdoria W,Sassuolo W,0,4
+Serie A Women,2023-12-11,Sassuolo W,Fiorentina W,1,2
+Serie A Women,2023-11-26,Napoli W,Juventus W,1,3
+Serie A Women,2024-02-03,AC Milan W,Fiorentina W,2,2
+Serie A Women,2024-01-13,AS Roma W,Pomigliano,3,0
+Serie A Women,2023-11-19,Sassuolo W,AS Roma W,0,2
+Serie A Women,2023-10-14,Como W,AC Milan W,0,0
+Serie A Women,2023-11-04,Fiorentina W,AC Milan W,1,0
+Serie A Women,2023-10-01,Napoli W,AC Milan W,0,1
+Serie A Women,2024-02-17,Fiorentina W,AS Roma W,0,1
+Serie A Women,2023-10-22,AC Milan W,Pomigliano,4,1
+Serie A Women,2023-10-07,AC Milan W,Juventus W,0,1
+Serie A Women,2023-11-05,Juventus W,AS Roma W,1,3
+Serie A Women,2023-10-22,Sampdoria W,AS Roma W,0,5
+Serie A Women,2024-01-13,Juventus W,AC Milan W,2,1
+Serie A Women,2023-12-17,Como W,AS Roma W,2,3
+Serie A Women,2024-02-10,Napoli W,AS Roma W,0,1
+Serie A Women,2023-10-15,AS Roma W,FC Internazionale Milano W,2,0
+Serie A Women,2023-11-26,AS Roma W,Fiorentina W,2,1
+Serie A Women,2024-03-23,AS Roma W,Sassuolo W,3,0
+Serie A Women,2024-01-22,AC Milan W,Como W,3,2
+Serie A Women,2023-12-10,AS Roma W,AC Milan W,2,1
+Serie A Women,2023-09-30,AS Roma W,Como W,4,1
+Serie A Women,2023-09-17,AC Milan W,AS Roma W,2,4
+Serie A Women,2024-04-21,Sampdoria W,AC Milan W,1,3
+Serie A Women,2024-05-01,Sassuolo W,AS Roma W,5,6
+Serie A Women,2024-04-20,Fiorentina W,AS Roma W,0,0
+Serie A Women,2024-05-05,AS Roma W,FC Internazionale Milano W,4,3
+Serie A Women,2024-02-13,AS Roma W,Sassuolo W,3,0
+Serie A Women,2024-05-13,Juventus W,AS Roma W,3,1
+Serie A Women,2024-02-18,AC Milan W,FC Internazionale Milano W,2,1
+Serie A Women,2024-03-30,Como W,AC Milan W,1,4
+Serie A Women,2024-05-05,AC Milan W,Como W,1,0
+Serie A Women,2023-11-18,AC Milan W,Sampdoria W,1,1
+Serie A Women,2024-04-14,AC Milan W,Napoli W,3,2
+Serie A Women,2024-05-19,AS Roma W,Fiorentina W,5,0
+Serie A Women,2024-05-01,Pomigliano,AC Milan W,2,2
+Serie A Women,2024-05-12,Napoli W,AC Milan W,1,1
+Serie A Women,2024-03-24,AC Milan W,Pomigliano,4,0
+Serie A Women,2024-04-15,AS Roma W,Juventus W,2,1
+Serie A Women,2024-01-21,Sassuolo W,Juventus W,0,1
+Serie A Women,2024-02-18,Pomigliano,Como W,3,4
+Serie A Women,2024-02-11,Pomigliano,FC Internazionale Milano W,2,6
+Serie A Women,2024-02-04,Sampdoria W,Pomigliano,1,0
+Serie A Women,2024-01-20,Sampdoria W,Napoli W,0,0
+Serie A Women,2024-02-14,Sampdoria W,AC Milan W,1,3
+Serie A Women,2024-03-17,FC Internazionale Milano W,Juventus W,3,3
+Serie A Women,2024-01-20,FC Internazionale Milano W,AS Roma W,2,0
+Serie A Women,2024-05-19,Pomigliano,Napoli W,3,1
+Serie A Women,2024-03-16,Pomigliano,Sampdoria W,0,5
+Serie A Women,2024-05-18,AC Milan W,Sampdoria W,3,1
+Serie A Women,2024-05-12,Como W,Pomigliano,2,0
+Serie A Women,2023-11-04,Pomigliano,Sampdoria W,0,1
+Serie A Women,2024-05-12,FC Internazionale Milano W,Sassuolo W,2,4
+Serie A Women,2024-05-06,Fiorentina W,Juventus W,0,2
+Serie A Women,2024-05-01,FC Internazionale Milano W,Fiorentina W,2,2
+Serie A Women,2024-05-01,Como W,Sampdoria W,3,1
+Serie A Women,2024-04-27,Napoli W,Como W,1,1
+Serie A Women,2024-04-27,Sampdoria W,Pomigliano,2,2
+Serie A Women,2024-04-26,Juventus W,FC Internazionale Milano W,0,2
+Serie A Women,2024-04-21,Napoli W,Pomigliano,1,1
+Serie A Women,2024-04-14,Pomigliano,Como W,1,2
+Serie A Women,2024-04-13,Sassuolo W,FC Internazionale Milano W,2,1
+Serie A Women,2024-03-30,Napoli W,Sampdoria W,2,0
+Serie A Women,2024-03-29,FC Internazionale Milano W,AS Roma W,1,2
+Serie A Women,2024-03-24,Fiorentina W,FC Internazionale Milano W,0,3
+Serie A Women,2024-03-23,Sampdoria W,Como W,1,0
+Serie A Women,2024-03-17,Como W,Napoli W,1,1
+Serie A Women,2024-03-16,Sassuolo W,Fiorentina W,1,0
+Serie A Women,2024-02-18,Juventus W,Napoli W,4,1
+Serie A Women,2024-02-11,Juventus W,Como W,5,0
+Serie A Women,2024-02-14,Como W,Fiorentina W,0,1
+Serie A Women,2024-02-03,FC Internazionale Milano W,Como W,2,3
+Serie A Women,2023-10-15,Juventus W,Sassuolo W,4,0
+Serie A Women,2024-02-03,Sassuolo W,Napoli W,2,0
+Serie A Women,2023-11-25,FC Internazionale Milano W,AC Milan W,1,0
+Serie A Women,2023-12-09,FC Internazionale Milano W,Sampdoria W,1,1
+Serie A Women,2023-11-19,Juventus W,FC Internazionale Milano W,5,0
+Serie A Women,2024-01-27,AS Roma W,Sampdoria W,2,0
+Serie A Women,2024-02-04,AS Roma W,Juventus W,3,1
+Serie A Women,2024-01-28,Pomigliano,AC Milan W,0,0
+Serie A Women,2023-12-16,AC Milan W,Napoli W,1,1
+Serie A Women,2023-12-18,Fiorentina W,FC Internazionale Milano W,4,2
+Serie A Women,2023-11-11,AC Milan W,Sassuolo W,1,1
+Serie A Women,2023-12-10,Napoli W,Como W,0,0
+Serie A Women,2023-11-19,Pomigliano,Napoli W,2,1
+Serie A Women,2023-10-08,Sassuolo W,FC Internazionale Milano W,1,2
+Serie A Women,2023-10-22,Fiorentina W,Juventus W,1,2
+Serie A Women,2023-11-05,Como W,FC Internazionale Milano W,2,1
+Serie A Women,2023-11-05,Napoli W,Sassuolo W,0,1
+Serie A Women,2023-10-15,Pomigliano,Fiorentina W,1,4
+Serie A Women,2023-10-07,Pomigliano,AS Roma W,0,5
+Serie A Women,2023-10-07,Sampdoria W,Como W,1,2
+Serie A Women,2023-10-14,Napoli W,Sampdoria W,0,2
+Serie A Women,2023-10-02,FC Internazionale Milano W,Fiorentina W,1,1
+Serie A Women,2023-10-01,Sassuolo W,Pomigliano,1,1
+Serie A Women,2024-02-17,Sassuolo W,Sampdoria W,2,0
+Serie A Women,2024-02-15,Napoli W,Pomigliano,2,0
+Serie A Women,2024-02-14,FC Internazionale Milano W,Juventus W,0,2
+Serie A Women,2024-02-11,Fiorentina W,Sampdoria W,2,1
+Serie A Women,2024-02-10,Sassuolo W,AC Milan W,1,0
+Serie A Women,2024-01-27,Napoli W,FC Internazionale Milano W,2,3
+Serie A Women,2024-01-29,Juventus W,Fiorentina W,2,2
+Serie A Women,2024-01-28,Como W,Sassuolo W,0,1
+Serie A Women,2024-01-21,Fiorentina W,Pomigliano,3,1
+Serie A Women,2024-01-14,Como W,Sampdoria W,0,1
+Serie A Women,2024-01-13,Napoli W,Fiorentina W,2,4
+Serie A Women,2024-01-14,FC Internazionale Milano W,Sassuolo W,0,1
+Serie A Women,2023-12-16,Sampdoria W,Juventus W,1,0
+Serie A Women,2023-12-17,Pomigliano,Sassuolo W,0,2
+Serie A Women,2023-12-09,Juventus W,Pomigliano,4,0
+Serie A Women,2023-11-25,Como W,Pomigliano,0,0
+Serie A Women,2023-11-18,Fiorentina W,Como W,3,0
+Serie A Women,2023-11-12,Sampdoria W,Fiorentina W,0,1
+Serie A Women,2023-11-12,FC Internazionale Milano W,Pomigliano,2,1
+Serie A Women,2023-11-12,Como W,Juventus W,0,3
+Serie A Women,2023-11-11,AS Roma W,Napoli W,6,0
+Serie A Women,2023-10-21,Sassuolo W,Como W,1,2
+Serie A Women,2023-10-21,FC Internazionale Milano W,Napoli W,2,0
+Serie A Women,2023-10-08,Fiorentina W,Napoli W,2,0
+Serie A Women,2023-10-01,Juventus W,Sampdoria W,4,1
+Serie A Women,2023-09-17,Sampdoria W,FC Internazionale Milano W,0,2
+Serie A Women,2023-09-16,Fiorentina W,Sassuolo W,2,1
+Serie A Women,2023-09-17,Como W,Napoli W,2,1
